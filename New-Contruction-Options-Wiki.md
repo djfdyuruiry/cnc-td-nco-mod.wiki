@@ -1,4 +1,4 @@
-- RULES.INI Full Guide
+- [RULES.INI Full Guide](wiki/RULES.INI-Full-Guide)
 - Lua Scripting Tutorial
 
 ----
