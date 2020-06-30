@@ -1,5 +1,3 @@
-# New Contruction Options Wiki
-
 - RULES.INI Full Guide
 - Lua Scripting Tutorial
 
