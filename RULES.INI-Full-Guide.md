@@ -1,1 +1,1 @@
-# RULES.INI Full Guide
+Guide goes here
