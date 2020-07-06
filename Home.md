@@ -3,7 +3,7 @@
 - [📃 RULES.INI Full Guide](wiki/1.-RULES.INI-Full-Guide)
 - [⚙ Lua Scripting Tutorial](wiki/2.-Lua-Scripting-Tutorial)
 
-- [🚄 Roadmap of Features](wiki/7.Roadmap)
+- [🚄 Roadmap of Features](wiki/7.-Roadmap)
 
 ----
 
